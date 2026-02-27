@@ -1,0 +1,10 @@
+python-dotenv
+azure-identity
+requests
+aiohttp
+azure-storage-blob
+streamlit
+azure-search-documents
+agent-framework
+agent-framework-azure-ai
+fpdf
